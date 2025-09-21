@@ -1,0 +1,180 @@
+body{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    background-color: rgb(red, green, blue);
+}
+.contenu{
+    width: 100%;
+}
+
+/*menu du site*/
+
+.menu{
+    width: 100%;
+    background: black;
+    display: flex;
+    justify-content: space-around;
+    place-items:center;
+    color:white;
+    padding: 30px;
+}
+.menu a{
+    text-decoration:none ;
+    font-family :"montserreat",sans-serif;
+    color: white;
+}
+.menu div {
+    padding: 20px;
+    border-radius: 15px;
+   -webkit-border-radius: 15px;
+   -moz-border-raduis: 15px;
+   -ms-border-raduis: 15px;
+   -O-border-radius: 15px;
+}
+ .menu div:hover{
+    background-color: violet;
+ }
+ /*corps*/
+ .corps{
+    padding: 0 100px;
+ }
+ .titre{
+    text-align: center;
+    color: violet;
+    margin: 40px 0;
+ }
+
+ /*presentation du cv*/
+ .presentation{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    border-radius: 15px;
+    background-color: white;
+    padding: 30px;
+    border-bottom: 20px solid violet;
+    -webkit-border-radius: 15px;
+   -moz-border-raduis: 15px;
+   -ms-border-raduis: 15px;
+   -O-border-radius: 15px;
+    
+ }
+ .image{
+    display: grid;
+    place-items: center;
+ }
+ .image img{
+    width: 300px;
+    border: 3px solid black;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+   -moz-border-raduis: 15px;
+   -o-border-radius: 15px;
+ }
+.propos{
+    text-align: center;
+}
+.propos h2 {
+    font-size: 35px;
+    color: chocolate;
+}
+.propos table td {
+    font-size: 20px;
+    padding: 15px;
+}
+.propos tr td:nth-chil(3) {
+    padding-left: 50px;
+}
+/*Competence*/
+
+.competence{
+    width: 100%;
+    border-radius: 15px;
+    background-color: white;
+    padding: 10px 0;
+    border-bottom: 20px solid violet;
+     -webkit-border-radius: 15px;
+   -moz-border-raduis: 15px;
+   -o-border-radius: 15px;
+}
+
+.competence table{
+    padding: 0 100px;
+}
+/*Diplome*/
+
+.diplome{
+     width: 100%;
+    border-radius: 15px;
+    background-color: white;
+    padding: 10px 0;
+    border-bottom: 20px solid violet;
+     -webkit-border-radius: 15px;
+   -moz-border-raduis: 15px;
+   -o-border-radius: 15px;
+}
+.diplome blockquote{
+    border-left: 5px solid silver;
+    height: 50px;
+    display: grid;
+    align-items: center;
+    padding-left: 10px;
+}
+
+/*Loisirs*/
+
+.loisir{
+     width: 100%;
+    border-radius: 15px;
+    background-color: white;
+    padding: 10px 0;
+    border-bottom: 20px solid violet;
+     -webkit-border-radius: 15px;
+   -moz-border-raduis: 15px;
+   -o-border-radius: 15px;
+}
+ .loisir p{
+    margin: 10px 50px;
+    font-size: 18px;
+ }
+
+ /*Contact*/
+
+ .contact{
+     width: 100%;
+    border-radius: 15px;
+    background-color: white;
+    padding: 10px 0;
+    border-bottom: 20px solid violet;
+     -webkit-border-radius: 15px;
+   -moz-border-raduis: 15px;
+   -o-border-radius: 15px;
+ }
+ .contact table{
+    padding: 0 100px;
+ }
+ .contact table td{
+    font-size: 20px;
+ }
+ .contact td{
+    padding: 15px 0;
+ }
+ .contact tr td:nth-child(3){
+    padding-left: 50px;
+ }
+
+ /*Responsible*/
+ @media screen and(max-width: 1500px){
+    p{color: cyan;}
+ }
+ @media screen and(max-width:1200px) {
+   .body
+   {
+      flex-direction: column;
+   }
+ }
+    
+ 
